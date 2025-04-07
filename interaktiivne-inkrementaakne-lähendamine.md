@@ -1,0 +1,1 @@
+Interaktiivne/inkrementaakne lähenemine on väga efektiivne metoodika, mis tagab toote arendamise ja täiustamise vastavalt pidevale tagasisidele ja muutuvatele nõudmistele. Seda kasutatakse laialdaselt tarkvara arenduses, projektides ja igasugustes ettevõtlusprotsessides, kus oluline on paindlikkus ja kiire reageerimisvõime.
